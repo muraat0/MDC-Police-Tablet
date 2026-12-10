@@ -2,30 +2,30 @@
 
 ## 📌 Proje Hakkında
 
-**Polis Tableti (MDC - Mobile Data Computer)** projesi, polis memurlarının sahada daha etkin, hızlı ve güvenli bilgiye erişebilmesini sağlamak amacıyla geliştirilmiştir. Bu uygulama sayesinde, görevli personel; plaka sorgulama, kişi bilgisi tarama, görev takibi gibi işlemleri tablet veya mobil cihaz üzerinden yapabilir.
+**Polis Tableti (MDC - Mobile Data Computer)**, polis ekiplerinin plaka ve kişi sorgulama, rapor ekleme, görev belirleme ve kullanıcı ekleme işlemlerinin arayüzünü denemek için hazırlanmış bir **Java Swing masaüstü prototipidir**.
+
+> ⚠️ Bu bir prototiptir. Sorgu ekranları veritabanına bağlanmaz; sabit örnek verilerle çalışır. Gerçek kullanım için tasarlanmamıştır.
 
 - 🎓 **Proje Sahibi:** Murat
-- 🛠️ **Teknolojiler:** Java (İntelij)
+- 🛠️ **Teknolojiler:** Java (IntelliJ)
 
 ---
 
-## 🎯 Proje Özellikleri
+## 🎯 Prototipteki Özellikler
 
-- 🔍 **Plaka Sorgulama:** Aracın kaydı, çalıntı durumu ve sahibi hakkında detaylı bilgiye erişim.
-- 👤 **Kişi Bilgisi Sorgulama:** Kimlik numarası veya isim üzerinden sabıka, GBT, ve izin durumu kontrolü.
-- 📍 **Görev Yönetimi:** Aktif görevlerin görüntülenmesi ve raporlanması.
-- 🗂️ **Veri Senkronizasyonu:** Offline kullanım için lokal veri önbellekleme ve online olduğunda eşzamanlama.
-- 🔐 **Yetkilendirme & Giriş Sistemi:** Polis personeline özel giriş sistemi (parola, kart okuyucu veya biyometrik).
-- 🌐 **API Entegrasyonu:** Emniyet Genel Müdürlüğü benzeri kurumsal servislerle veri alışverişi.
+- 🔍 **Plaka Sorgulama:** Örnek plakalardan birini (`34ABC123`, `06XYZ789`) girdiğinizde sabit örnek kaydı gösterir.
+- 👤 **Kişi Sorgulama:** Örnek TC kimlik numaralarından birini (`12345678901`, `98765432109`) girdiğinizde sabit örnek kaydı gösterir.
+- 📝 **Rapor Ekleme, Görev Belirleme, Kullanıcı Ekleme:** Konsol menüsünde seçenek olarak bulunur. Bu seçeneklerin verileri kalıcı olarak kaydedip kaydetmediği doğrulanmadı.
 
 ---
 
 ## 🧱 Kullanılan Teknolojiler
 
-| Katman             | Teknoloji             |
-|--------------------|------------------------|
-| Sunucu (Backend)   | Java                   |
-| Veritabanı         | MySQL                  |
+| Katman                | Teknoloji                                                        |
+|-----------------------|------------------------------------------------------------------|
+| Arayüz                | Java Swing                                                       |
+| Veritabanı şeması     | Microsoft SQL Server (`MDC.sql`)                                 |
+| Bağlantı kodu         | JDBC (`Database.java`); şu an arayüz ekranları tarafından kullanılmıyor |
 
 ---
 
@@ -39,14 +39,12 @@
 - https://prnt.sc/wRzeXaWNJjwu > Görev belirleme
 - https://prnt.sc/JZfN8tRkq0Ng > Kullanıcı ekleme
 
-
-
-
 ---
 
 ## ⚙️ Kurulum ve Çalıştırma
 
 1. Bu repoyu klonlayın:
    ```bash
-   git clone https://github.com/kullaniciadi/mdc.git
-   cd mdc
+   git clone https://github.com/muraat0/MDC-Police-Tablet.git
+   cd MDC-Police-Tablet
+   ```
