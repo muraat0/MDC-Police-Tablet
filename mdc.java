@@ -19,7 +19,7 @@ public class mdc extends mdcrapor
         String password = sc.nextLine();
 
 
-        if (username.equals("Murat") && password.equals("***SIFRE-KALDIRILDI***")) {
+        if (GirisBilgileri.dogrula(username, password)) {
             System.out.println("Amir " + username + " yönetim paneline hoş geldin!");
             System.out.println("1: Şüpheli sorgulama | 2: Plaka sorgulama | 3: Rapor ekleme | 4: Görev belirle  | 5: Kullanıcı ekle ");
             System.out.print(">>>> ");
