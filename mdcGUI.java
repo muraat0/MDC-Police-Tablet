@@ -76,13 +76,15 @@ public class mdcGUI extends JFrame {
             String user = usernameField.getText();
             String pass = new String(passwordField.getPassword());
 
-            if(user.equals("Murat") && pass.equals("***SIFRE-KALDIRILDI***")){
+            if(GirisBilgileri.dogrula(user, pass)){
                 currentUser = user;
                 openMainPanel();
                 dispose();
             }
             else{
-                statusLabel.setText("Hatalı giriş!");
+                statusLabel.setText(GirisBilgileri.tanimliMi()
+                        ? "Hatalı giriş!"
+                        : "MDC_APP_USER ve MDC_APP_PASSWORD tanımlı değil.");
             }
 
         });
