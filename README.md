@@ -31,6 +31,12 @@
 
 ## 🖥️ Ekran Görüntüleri
 
+| Giriş ekranı | Ana panel |
+|---|---|
+| <img src="Giri%C5%9F.png" alt="Giriş ekranı" width="320"> | <img src="Panel.png" alt="Ana panel" width="480"> |
+
+Diğer ekranlar:
+
 - https://prnt.sc/3SMlMRiKPqqK > Login
 - https://prnt.sc/0kvnLIOIh9Ah > Sorgu 1
 - https://prnt.sc/JCF29IcsM2nc > Sorgu 2
