@@ -48,3 +48,44 @@
    git clone https://github.com/muraat0/MDC-Police-Tablet.git
    cd MDC-Police-Tablet
    ```
+
+2. Giriş bilgilerini ortam değişkeni olarak tanımlayın. Kullanıcı adı ve şifre artık kodda yazılı değildir; tanımlanmazsa giriş yapılamaz. Değişkenlerin listesi `.env.example` dosyasındadır.
+
+   PowerShell (Windows):
+   ```powershell
+   $env:MDC_APP_USER = "kullanici-adiniz"
+   $env:MDC_APP_PASSWORD = "sifreniz"
+   ```
+
+   Bash (Linux / macOS):
+   ```bash
+   export MDC_APP_USER="kullanici-adiniz"
+   export MDC_APP_PASSWORD="sifreniz"
+   ```
+
+   IntelliJ IDEA kullanıyorsanız aynı değişkenleri **Run > Edit Configurations > Environment variables** alanına girebilirsiniz.
+
+3. Derleyin (JDK 8 veya üzeri):
+   ```bash
+   javac -encoding UTF-8 -d out *.java
+   ```
+
+4. Çalıştırın:
+   ```bash
+   # Swing arayüzü
+   java -cp out Algoritmafinal.mdcGUI
+
+   # Konsol sürümü
+   java -cp out Algoritmafinal.mdc
+   ```
+
+---
+
+## 🔐 Ortam Değişkenleri
+
+| Değişken | Nerede kullanılır |
+|---|---|
+| `MDC_APP_USER`, `MDC_APP_PASSWORD` | Konsol ve Swing arayüzündeki giriş kontrolü (`GirisBilgileri.java`) |
+| `MDC_DB_USER`, `MDC_DB_PASSWORD` | SQL Server bağlantısı (`Database.java`) |
+
+`MDC.sql` içindeki örnek kullanıcının şifresi `DEGISTIR_BENI` olarak bırakılmıştır; şemayı kurarken kendi değerinizle değiştirin. Gerçek şifreleri koda, SQL dosyasına veya `.env` dosyasına yazıp depoya göndermeyin (`.env` dosyası `.gitignore` ile dışarıda tutulur).

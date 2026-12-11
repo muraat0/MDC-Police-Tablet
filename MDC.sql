@@ -41,7 +41,7 @@ CREATE TABLE Raporlar (
 
 -- TEST VERÝSÝ EKLEME (Giriþ yapabilmen için)
 INSERT INTO Kullanicilar (Username, Password, Rank, AddedBy) 
-VALUES ('Murat', '***SIFRE-KALDIRILDI***', 'Amir', 'Sistem');
+VALUES ('Murat', 'DEGISTIR_BENI', 'Amir', 'Sistem');
 
 INSERT INTO Supheliler (TC, AdSoyad, SucKaydi, AranmaDurumu)
 VALUES ('12345678901', 'Ahmet Yýlmaz', 'Hýrsýzlýk (2022)', 1);
