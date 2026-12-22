@@ -15,7 +15,7 @@
 
 - 🔍 **Plaka Sorgulama:** Örnek plakalardan birini (`34ABC123`, `06XYZ789`) girdiğinizde sabit örnek kaydı gösterir.
 - 👤 **Kişi Sorgulama:** Örnek TC kimlik numaralarından birini (`12345678901`, `98765432109`) girdiğinizde sabit örnek kaydı gösterir.
-- 📝 **Rapor Ekleme, Görev Belirleme, Kullanıcı Ekleme:** Konsol menüsünde seçenek olarak bulunur. Bu seçeneklerin verileri kalıcı olarak kaydedip kaydetmediği doğrulanmadı.
+- 📝 **Rapor Ekleme, Görev Belirleme, Kullanıcı Ekleme:** Konsol menüsünde ve Swing arayüzünde form olarak bulunur. Girilen bilgiler kalıcı olarak kaydedilmez; program kapanınca silinir.
 
 ---
 
